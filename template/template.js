@@ -1,28 +1,63 @@
-var article = document.body.getElementsByTagName("article")[0].innerHTML;
-$.get("/template/template.head", function (head) {
-    $("head").append(head);
-    $.get("/template/template.body", function (body) {
-        $("body").css({opacity: 0});    
-        window.setTimeout(function() {
-            $("body").html(body);
-            $("#content>.col-sm-10>.article").html(article);
-            prepareCategories();        
-            $("body").css({opacity: 1});    
-        }, 500);
-    });
-});
+async function loadTemplate(path) {
+    const response = await fetch(path);
+    if (!response.ok) {
+        throw new Error(`Could not load ${path}: HTTP ${response.status}`);
+    }
+    return response.text();
+}
 
-function prepareCategories() {
-    $("#sideBar").find(".label").each(function (i, v) {
-        var cl = "." + v.classList[2];
-        var count = $("#content").find(cl).length;
-        if (count > 0) {
-            $(v).show();
-            v.nextElementSibling.innerText = count;
-            $(v).click(function () {
-                $("#content").find(".label").parent().parent().hide();
-                $("#content").find(cl).parent().parent().show();
+async function renderPage() {
+    const article = document.querySelector("article");
+
+    try {
+        const [head, body] = await Promise.all([
+            loadTemplate("/template/template.head?v=2"),
+            loadTemplate("/template/template.body")
+        ]);
+
+        const layout = document.createElement("template");
+        layout.innerHTML = body;
+        const content = layout.content.querySelector("#content .article");
+        const highlighter = layout.content.querySelector("script[src]");
+        const highlighterScript = document.createElement("script");
+        highlighterScript.src = highlighter.getAttribute("src");
+        highlighter.remove();
+
+        content.append(...article.childNodes);
+        document.head.insertAdjacentHTML("beforeend", head);
+        document.body.style.opacity = "0";
+        document.body.replaceChildren(layout.content);
+        prepareCategories(content);
+        document.body.append(highlighterScript);
+
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                document.body.style.opacity = "1";
+            });
+        });
+    } catch (error) {
+        article.style.opacity = "1";
+        document.body.style.opacity = "1";
+        console.error(error);
+    }
+}
+
+function prepareCategories(content) {
+    const cards = [...content.querySelectorAll(".article-banner")];
+    document.querySelectorAll("#sideBar .categoryFilter").forEach(filter => {
+        const category = filter.classList[2];
+        const matchingCards = cards.filter(card => card.getElementsByClassName(category).length);
+
+        if (matchingCards.length > 0) {
+            filter.style.display = "inline";
+            filter.nextElementSibling.textContent = matchingCards.length;
+            filter.addEventListener("click", () => {
+                cards.forEach(card => {
+                    card.hidden = !matchingCards.includes(card);
+                });
             });
         }
     });
 }
+
+renderPage();
