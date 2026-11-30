@@ -6,7 +6,7 @@
     </head>
     <body>
         <article style="opacity: 0">
-        	<h2>L&#8211;system.<br><small>27.12.2016</small></h2>
+            <h1>L&#8211;system.<br><small>27.12.2016</small></h1>
             <p class="lead">
                 In last few days, I implemented &#8211; just for fun (you know, programmer :)) &#8211; something called L&#8211;system or Lindenmayer system. 
             </p>
@@ -17,13 +17,13 @@
                 <img src="/images/l-system/l-system-ui.png"></img>
             </p>
             <p>
-                Top left you find canvas, where the final 'art' is drawn. Next on the right side, there is a box with settings. Starting from top, you can select some prepared examples like Koch's curve or Sierpienski triangle, set angle for turtle graphics output, set axiom and define rewritting rules ('<strong>Pattern</strong>' is rewritten to the '<strong>Replace</strong>'). When you click on <span class="btn-xs btn-primary">Set</span>, current state is cleared and new state is set according to the settings box. Finally clicking on <span class="btn-xs btn-default">Add rule</span> adds new rewritting rule to the table of rules. Bottom of the screen is designed to be the log of application activity. You can <span class="btn-xs btn-primary">Iterate</span> step further or <span class="btn-xs btn-default">Clear history</span> (clears the history of iterations). In table, you can see the whole history (unless you clear it), axioms (0. iterations) is green colored.
+                Top left you find canvas, where the final 'art' is drawn. Next on the right side, there is a box with settings. Starting from top, you can select some prepared examples like Koch's curve or Sierpienski triangle, set angle for turtle graphics output, set axiom and define rewritting rules ('<strong>Pattern</strong>' is rewritten to the '<strong>Replace</strong>'). When you click on <kbd>Set</kbd>, current state is cleared and new state is set according to the settings box. Finally clicking on <kbd>Add rule</kbd> adds new rewritting rule to the table of rules. Bottom of the screen is designed to be the log of application activity. You can <kbd>Iterate</kbd> step further or <kbd>Clear history</kbd> (clears the history of iterations). In table, you can see the whole history (unless you clear it), axioms (0. iterations) is green colored.
             </p>
             <h3>What those letters stands for?</h3>
             <p>
                 Well, good question ;). As you can use every letter you want, in axioms and rewritting rules, some has special meanings in terms of turtle graphics in our application. Brief explanation in table:
             </p>
-            <table class="table table-striped">
+            <table class="striped">
                 <thead>
                     <th>Letter</th>
                     <th>Meaning</th>
@@ -64,7 +64,7 @@
                 </tbody>
             </table>
             <p>
-                Therefore if you want to see something drawn on the canvas, you have to use some of above letters in your sentences. For example to draw equal-sided triangle, you have to set angle to the <code>60°</code>, axiom <code>F--F--F</code> and click <span class="btn-xs btn-primary">Set</span>. Try it! If you want to see it better, use <span class="btn-xs btn-info"><i class="fa fa-search-plus"></i></span> button.
+                Therefore if you want to see something drawn on the canvas, you have to use some of above letters in your sentences. For example to draw equal-sided triangle, you have to set angle to the <code>60°</code>, axiom <code>F--F--F</code> and click <kbd>Set</kbd>. Try it! If you want to see it better, use <kbd>Zoom in</kbd> button.
             </p>
             <h3>Last, but not least.</h3>
             <p>
@@ -75,6 +75,6 @@
                 UPDATE: <a href="/l-system-ii.html">Second article</a> is available.
             </p>
         </article>
-        <script src="/template/template.js?v=3"></script>
+        <script src="/template/template.js?v=7"></script>
     </body>
 </html>

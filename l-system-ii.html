@@ -6,7 +6,7 @@
     </head>
     <body>
         <article style="opacity: 0">
-        	<h2>L&#8211;system II.<br><small>11.01.2017</small></h2>
+            <h1>L&#8211;system II.<br><small>11.01.2017</small></h1>
             <p class="lead">
                 As I promised before, this is the second article concerning L&#8211;system topic. This time we will try to cover a little bit theory and also implementation details of L&#8211;system web application implemented in JavaScript.
             </p>
@@ -58,7 +58,7 @@
                     </li>
                 </ul>
                 If we have following commands:
-                <table class="table table-striped">
+                <table class="striped">
                 <thead>
                     <th>Command</th>
                     <th>Meaning</th>
@@ -103,7 +103,7 @@
             <p>
                 Well, I suppose, it is clear now, how turtle graphics works (at least in our situation). Let's look on complete command set for turtle in L-system application. You can find it in the following table.
             </p>
-            <table class="table table-striped">
+            <table class="striped">
                 <thead>
                     <th>Letter</th>
                     <th>Meaning</th>
@@ -151,7 +151,7 @@
                 As said before, L-system web application is implemented in JavaScript and using web browser as user interface. I will omit description of HTML code and JavaScript code for manipulating UI, as those are not interesting from perspective of this article. It is sufficient to know, that I'm using <a href="http://getbootstrap.com">Bootstrap</a> as it provides responsible design with only little effort and for the turtle graphics I'm using HTML <code>canvas</code> element.
             </p>
             <p>
-                Ok, let's see what is happening. After you press <span class="btn-xs btn-primary">Iterate</span> button, function <code>doNextIteration(previous, rules)</code> is called with parameters <code>previous</code> (containing string made in previous step) and <code>rules</code> (array with rewriting rules).
+                Ok, let's see what is happening. After you press <kbd>Iterate</kbd> button, function <code>doNextIteration(previous, rules)</code> is called with parameters <code>previous</code> (containing string made in previous step) and <code>rules</code> (array with rewriting rules).
             </p>
             <pre class="prettyprint">
                 function doNextIteration(previous, rules) {
@@ -229,6 +229,6 @@
                 I hope, you now have some overview over such interesting topic, which L&#8211;system, with no doubt, is. You can also read <a href="/l-system.html">first article</a> describing application from the common user point of view. I will be happy as well, when you clone and play with sources from <a href="https://github.com/nigol/l-system">Github repository</a> :). For further reference, search the net. And you can read book <a href="http://algorithmicbotany.org/papers/abop/abop.pdf">The Algorithmic Beauty of Plants</a> by Aristid Lindenmayer and Przemyslaw Prusinkiewicz. It is on my TO-READ list too ;).
             </p>
         </article>
-        <script src="/template/template.js?v=3"></script>
+        <script src="/template/template.js?v=7"></script>
     </body>
 </html>

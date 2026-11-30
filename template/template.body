@@ -1,64 +1,53 @@
-<div class="container">
-    
-    <div class="row">
-        <div id="content">
-            <div class="wide">
-                <h1>Martin Polák &#8211; blog</h1>
-            </div>
-            <div class="col-sm-10">
-                <div class="article">
-                </div>
-                <ul class="pager" id="backToIndex">
-                    <li><a href="/index.html">Back to index</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="col-sm-2" id="sideBar">
-            <p style="text-align: center">
-                <img src="/images/me.jpg" class="img-circle" alt="Me on photo." width="150" height="150">
-            </p>
-            <p style="text-align: center">
-                <a class="btn btn-social-icon btn-linkedin" href="https://cz.linkedin.com/in/martin-polák-268028a">
-                    <span class="fa fa-linkedin"></span>
-                </a>
-                <a class="btn btn-social-icon btn-twitter" href="https://twitter.com/nigolcz">
-                    <span class="fa fa-twitter"></span>
-                </a>
-                <a class="btn btn-social-icon btn-github" href="https://github.com/nigol">
-                    <span class="fa fa-github"></span>
-                </a>
-            </p>
-            <p style="text-align: center">
-                <i class="fa fa-comments"></i> → nigol@nigol.cz
-            </p>
-            <p style="text-align: center">
-                <span class="label label-default categoryUncategorized categoryFilter" style="display: none">uncategorized</span> <span class="badge"></span>
-                <span class="label label-default categoryJava categoryFilter" style="display: none">java</span> <span class="badge"></span>
-                <span class="label label-default categoryEjb categoryFilter" style="display: none">ejb</span> <span class="badge"></span>
-                <span class="label label-default categoryJavascript categoryFilter" style="display: none">javascript</span> <span class="badge"></span>
-                <span class="label label-default categoryAws categoryFilter" style="display: none">AWS</span> <span class="badge"></span>
-            </p>
-            <p style="text-align: center">
-                <a href="http://l-system.nigol.cz">
-                    <img src="/images/plant180.png" alt="L-system"></img>
-                </a>
-            </p>
-            <p style="text-align: center">
-                <a href="http://c.nigol.cz">
-                    <img src="/images/ctverecek.png" srcset="/images/ctverecek.png 1x, /images/ctverecek2x.png 2x" alt="Mazaný Čtvereček"></img>
-                </a>
-            </p>
-        </div>
+<header class="masthead">
+    <div class="shell masthead-inner">
+        <a class="wordmark" href="/index.html">Martin Polák<span> / blog</span></a>
+        <nav class="masthead-links" aria-label="Links">
+            <a href="https://github.com/nigol">GitHub</a>
+            <a href="/feed.rss">RSS</a>
+        </nav>
     </div>
+</header>
+
+<div class="shell page-layout">
+    <main id="content">
+        <div class="article"></div>
+        <section class="topics" id="topics" aria-label="Filter articles by category" hidden>
+            <div class="topic-list">
+                <button type="button" class="outline" data-category="all" aria-pressed="true">All</button>
+                <button type="button" class="outline" data-category="java" aria-pressed="false" hidden>java</button>
+                <button type="button" class="outline" data-category="javascript" aria-pressed="false" hidden>javascript</button>
+                <button type="button" class="outline" data-category="ejb" aria-pressed="false" hidden>ejb</button>
+                <button type="button" class="outline" data-category="aws" aria-pressed="false" hidden>AWS</button>
+                <button type="button" class="outline" data-category="uncategorized" aria-pressed="false" hidden>uncategorized</button>
+            </div>
+        </section>
+        <p class="back-link" id="backToIndex"><a href="/index.html">← Back to index</a></p>
+    </main>
+
+    <aside id="sideBar" aria-label="About the author and blog">
+        <div class="author">
+            <img src="/images/me.jpg" alt="Martin Polák" width="64" height="64">
+            <div>
+                <strong>Martin Polák</strong>
+                <a href="mailto:nigol@nigol.cz">nigol@nigol.cz</a>
+            </div>
+        </div>
+        <div class="profiles">
+            <a href="https://cz.linkedin.com/in/martin-polák-268028a">LinkedIn</a>
+            <a href="https://twitter.com/nigolcz">Twitter</a>
+        </div>
+
+        <section class="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li><a href="http://l-system.nigol.cz"><img src="/images/plant180.png" alt="" width="34" height="34"> L-system <span aria-hidden="true">↗</span></a></li>
+                <li><a href="http://c.nigol.cz"><img src="/images/ctverecek.png" srcset="/images/ctverecek2x.png 2x" alt="" width="34" height="34"> Mazaný Čtvereček <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </section>
+    </aside>
 </div>
 
-<footer class="footer">
-    <div class="container">
-        <p>
-            <span class="text-muted">Martin Polák 2025.</span>
-            <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" srcset="https://i.creativecommons.org/l/by/4.0/88x31.png, https://i.creativecommons.org/l/by/4.0/88x31.png 2x"/></a><br />Toto dílo podléhá licenci <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Uveďte původ 4.0 Mezinárodní License</a>.
-        </p>
-    </div>
+<footer class="shell site-footer">
+    <span>Martin Polák 2025</span>
+    <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons BY 4.0</a>
 </footer>
-
-<script src="https://cdn.rawgit.com/google/code-prettify/master/loader/run_prettify.js"></script>

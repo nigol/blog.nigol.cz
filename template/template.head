@@ -1,11 +1,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="alternate" type="application/rss+xml" 
-      title="RSS Feed" 
-      href="/feed.rss" />
-<link rel=icon href=/images/favicon.png sizes="16x16" type="image/png">
-<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-<link rel="stylesheet" href="/styles/sticky-footer.css">
-<link rel="stylesheet" href="/styles/style.css">
-<link href='https://fonts.googleapis.com/css?family=Pacifico' rel='stylesheet' type='text/css'>
-<link href="https://fonts.googleapis.com/css?family=Rubik+Mono+One" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/feed.rss">
+<link rel="icon" href="/images/favicon.png" sizes="16x16" type="image/png">
+<link rel="stylesheet" href="/styles/vendor/oat-1.1.0.min.css">
+<link rel="stylesheet" href="/vendor/code-prettify-0.1.0/prettify.css">
+<link rel="stylesheet" href="/styles/style.css?v=4">
