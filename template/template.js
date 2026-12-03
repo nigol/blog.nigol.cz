@@ -24,7 +24,7 @@ async function renderPage() {
     try {
         const [head, body] = await Promise.all([
             loadTemplate("/template/template.head?v=5"),
-            loadTemplate("/template/template.body?v=8")
+            loadTemplate("/template/template.body?v=9")
         ]);
 
         const layout = document.createElement("template");
